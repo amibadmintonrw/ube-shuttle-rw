@@ -545,7 +545,7 @@ footer strong{color:white}
    NEVER use your secret/service_role key here.
 ========================================== */
 
-const SUPABASE_URL = "https://zedvsawleudenzdjuolr.supabase.co/rest/v1/";
+const SUPABASE_URL = "https://zedvsawleudenzdjuolr.supabase.co";
 const SUPABASE_KEY = "sb_publishable_HUwiAiZ_26uwoBElHCz-cQ_8piKmQQf";
 
 /* ==========================================
@@ -609,35 +609,61 @@ function safeValue(row, possibleNames){
   return "";
 }
 
+
 /* ==========================================
    CHECK SUPABASE CONFIGURATION
 ========================================== */
 
-if(
-  SUPABASE_URL === "https://zedvsawleudenzdjuolr.supabase.co/rest/v1/" ||
-  SUPABASE_KEY === "sb_publishable_HUwiAiZ_26uwoBElHCz-cQ_8piKmQQf"
-){
+const configReady =
+  typeof SUPABASE_URL === "string" &&
+  SUPABASE_URL.startsWith("https://") &&
+  SUPABASE_URL.endsWith(".supabase.co") &&
+  typeof SUPABASE_KEY === "string" &&
+  SUPABASE_KEY.startsWith("sb_publishable_") &&
+  !SUPABASE_URL.includes("YOUR_PROJECT") &&
+  !SUPABASE_KEY.includes("YOUR_PUBLISHABLE");
+
+if (!configReady) {
   setStatus(
     registrationStatus,
-    "Website setup is not complete yet. Add your Supabase Project URL and Publishable key in the code.",
+    "Supabase configuration is missing or incorrect. Check your Project URL and Publishable key.",
     "error"
   );
 
-  playerList.innerHTML = '<li class="empty">Database connection not configured yet.</li>';
+  playerList.innerHTML =
+    '<li class="empty">Database connection not configured yet.</li>';
 
-  competitionList.textContent = "Database connection not configured yet.";
-  resultsList.textContent = "Database connection not configured yet.";
+  competitionList.textContent =
+    "Database connection not configured yet.";
 
-}else if(!window.supabase){
+  resultsList.textContent =
+    "Database connection not configured yet.";
+
+} else if (!window.supabase) {
   setStatus(
     registrationStatus,
-    "The database library could not load. Check your internet connection and reload.",
+    "Supabase library could not load. Check your internet connection.",
     "error"
   );
 
-}else{
-  db = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
-  startWebsite();
+} else {
+  try {
+    db = window.supabase.createClient(
+      SUPABASE_URL,
+      SUPABASE_KEY
+    );
+
+    startWebsite();
+
+  } catch (error) {
+    console.error("Supabase setup error:", error);
+
+    setStatus(
+      registrationStatus,
+      "Could not initialise the database connection.",
+      "error"
+    );
+  }
 }
 
 /* ==========================================
