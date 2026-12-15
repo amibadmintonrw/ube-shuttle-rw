@@ -940,7 +940,9 @@ loginForm.addEventListener("submit", async function(event) {
       throw new Error("Login succeeded but no user was returned.");
     }
 
-    await verifyAdmin(loginData.user);
+    setStatus(loginStatus, "Login successful. Checking owner permissions...", "success");
+
+await verifyAdmin(loginData.user);
 
   } catch (error) {
     console.error("Owner login error:", error);
