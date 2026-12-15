@@ -1,81 +1,1072 @@
+
 <!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#064b30">
-<title>UBE SHUTTLE RW | Rwanda Badminton Community</title>
+<title>UBE SHUTTLE RW | Small Country. Big Dreams.</title>
+
 <style>
-:root{--green:#064b30;--dark:#033b26;--mint:#e8f2ec;--ink:#10251b;--muted:#64756b;--white:#fff}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:#f7faf8;position:relative}
-body:before{content:"USR.AMI";position:fixed;inset:20% -10% auto;text-align:center;font-size:clamp(5rem,19vw,16rem);font-weight:900;letter-spacing:.08em;color:rgba(6,75,48,.035);white-space:nowrap;pointer-events:none;z-index:-1}
-header{background:var(--green);color:white;padding:18px max(22px,calc((100% - 1120px)/2));display:flex;justify-content:space-between;align-items:center;gap:20px}
-.brand{display:flex;align-items:center;gap:12px;font-weight:850;letter-spacing:.04em}.logo{width:43px;height:43px;border:1px solid #ffffff80;border-radius:50%;display:grid;place-items:center;font-weight:900}
-nav{display:flex;gap:20px;flex-wrap:wrap}nav a{color:white;text-decoration:none;font-size:.92rem;opacity:.92}
-.hero{background:linear-gradient(125deg,var(--dark),var(--green));color:white;padding:76px max(22px,calc((100% - 1120px)/2)) 70px;position:relative;overflow:hidden}
-.hero:after{content:"USR.AMI";position:absolute;right:-20px;bottom:-30px;font-size:clamp(4rem,15vw,12rem);font-weight:900;color:#ffffff0b;white-space:nowrap;pointer-events:none}
-.eyebrow{letter-spacing:.18em;font-size:.75rem;font-weight:800;color:#c7e5d3}.hero h1{font-size:clamp(2.5rem,7vw,5.4rem);line-height:.98;max-width:850px;margin:18px 0}.hero p{max-width:700px;line-height:1.7;color:#e0eee6;font-size:1.08rem}.cta{display:inline-block;margin-top:15px;background:white;color:var(--green);padding:13px 20px;border-radius:7px;text-decoration:none;font-weight:800}
-main{max-width:1120px;margin:auto;padding:36px 22px 70px}.intro{max-width:760px;color:var(--muted);line-height:1.7}.section{margin-top:54px}.section h2{font-size:1.9rem;margin:0 0 12px;color:var(--green)}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:22px}.card{background:white;border:1px solid #e0e9e3;border-radius:14px;padding:23px;box-shadow:0 8px 24px #0b3a2010}.card h3{margin:0 0 9px;color:var(--green)}.card p{color:var(--muted);line-height:1.6;margin:0}
-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:20px}label{display:grid;gap:7px;font-weight:700;font-size:.9rem}input,select{width:100%;padding:13px;border:1px solid #cbd8cf;border-radius:8px;font:inherit;background:white}button{border:0;background:var(--green);color:white;padding:13px 18px;border-radius:8px;font:inherit;font-weight:800;cursor:pointer}button:hover{background:var(--dark)}.wide{grid-column:1/-1}.notice{font-size:.88rem;color:var(--muted);line-height:1.6;margin-top:12px}.list{padding:0;list-style:none}.list li{padding:12px 0;border-bottom:1px solid #e3ebe5}.empty{color:var(--muted);padding:15px 0}
-footer{background:var(--dark);color:#e5f0e9;padding:30px 22px;text-align:center;line-height:1.7}footer strong{color:white}
-@media(max-width:650px){header{align-items:flex-start;flex-direction:column}nav{gap:14px}.hero{padding-top:56px}}
+:root{
+  --green:#064b30;
+  --dark:#033b26;
+  --mint:#e8f2ec;
+  --ink:#10251b;
+  --muted:#64756b;
+  --white:#fff;
+  --border:#dfe9e2;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:Inter,ui-sans-serif,system-ui,-apple-system,
+  BlinkMacSystemFont,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:#f7faf8;
+  position:relative;
+}
+body:before{
+  content:"USR.AMI";
+  position:fixed;
+  inset:20% -10% auto;
+  text-align:center;
+  font-size:clamp(5rem,19vw,16rem);
+  font-weight:900;
+  letter-spacing:.08em;
+  color:rgba(6,75,48,.035);
+  white-space:nowrap;
+  pointer-events:none;
+  z-index:-1;
+}
+header{
+  background:var(--green);
+  color:white;
+  padding:16px max(22px,calc((100% - 1120px)/2));
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:20px;
+}
+.brand{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  font-weight:850;
+  letter-spacing:.04em;
+}
+.logo{
+  width:43px;
+  height:43px;
+  border:1px solid #ffffff80;
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  font-weight:900;
+}
+nav{
+  display:flex;
+  gap:17px;
+  flex-wrap:wrap;
+}
+nav a{
+  color:white;
+  text-decoration:none;
+  font-size:.9rem;
+}
+nav a:hover{text-decoration:underline}
+.hero{
+  background:linear-gradient(125deg,var(--dark),var(--green));
+  color:white;
+  padding:76px max(22px,calc((100% - 1120px)/2)) 70px;
+  position:relative;
+  overflow:hidden;
+}
+.hero:after{
+  content:"USR.AMI";
+  position:absolute;
+  right:-20px;
+  bottom:-30px;
+  font-size:clamp(4rem,15vw,12rem);
+  font-weight:900;
+  color:#ffffff0b;
+  white-space:nowrap;
+  pointer-events:none;
+}
+.eyebrow{
+  letter-spacing:.18em;
+  font-size:.75rem;
+  font-weight:800;
+  color:#c7e5d3;
+}
+.hero h1{
+  font-size:clamp(2.5rem,7vw,5.4rem);
+  line-height:.98;
+  max-width:850px;
+  margin:18px 0;
+}
+.hero p{
+  max-width:700px;
+  line-height:1.7;
+  color:#e0eee6;
+  font-size:1.08rem;
+}
+.cta{
+  display:inline-block;
+  margin-top:15px;
+  background:white;
+  color:var(--green);
+  padding:13px 20px;
+  border-radius:7px;
+  text-decoration:none;
+  font-weight:800;
+}
+main{
+  max-width:1120px;
+  margin:auto;
+  padding:36px 22px 70px;
+}
+.intro{
+  max-width:760px;
+  color:var(--muted);
+  line-height:1.7;
+}
+.section{margin-top:54px}
+.section h2{
+  font-size:1.9rem;
+  margin:0 0 12px;
+  color:var(--green);
+}
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:16px;
+  margin-top:22px;
+}
+.card{
+  background:white;
+  border:1px solid var(--border);
+  border-radius:14px;
+  padding:23px;
+  box-shadow:0 8px 24px #0b3a2010;
+  min-width:0;
+}
+.card h3{
+  margin:0 0 9px;
+  color:var(--green);
+}
+.card p{
+  color:var(--muted);
+  line-height:1.6;
+  margin:0;
+}
+form{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:14px;
+  margin-top:20px;
+}
+label{
+  display:grid;
+  gap:7px;
+  font-weight:700;
+  font-size:.9rem;
+}
+input,select{
+  width:100%;
+  padding:13px;
+  border:1px solid #cbd8cf;
+  border-radius:8px;
+  font:inherit;
+  background:white;
+  color:var(--ink);
+}
+input[type="checkbox"]{
+  width:19px;
+  height:19px;
+  accent-color:var(--green);
+}
+button{
+  border:0;
+  background:var(--green);
+  color:white;
+  padding:13px 18px;
+  border-radius:8px;
+  font:inherit;
+  font-weight:800;
+  cursor:pointer;
+}
+button:hover{background:var(--dark)}
+button:disabled{opacity:.55;cursor:not-allowed}
+.secondary-button{
+  background:#e8f2ec;
+  color:var(--green);
+}
+.secondary-button:hover{background:#d8e9dd}
+.danger-button{background:#8b2929}
+.danger-button:hover{background:#6f2020}
+.wide{grid-column:1/-1}
+.notice{
+  font-size:.88rem;
+  color:var(--muted);
+  line-height:1.6;
+  margin-top:12px;
+}
+.list{
+  padding:0;
+  list-style:none;
+}
+.list li{
+  padding:12px 0;
+  border-bottom:1px solid #e3ebe5;
+}
+.empty{
+  color:var(--muted);
+  padding:15px 0;
+}
+.status{
+  font-size:.92rem;
+  line-height:1.5;
+  margin-top:12px;
+}
+.success{color:#176b3b}
+.error{color:#a22b2b}
+.admin-box{
+  background:white;
+  border:1px solid var(--border);
+  border-radius:14px;
+  padding:22px;
+  margin-top:20px;
+}
+.admin-box h3{color:var(--green)}
+.admin-player{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:12px;
+  padding:13px 0;
+  border-bottom:1px solid var(--border);
+}
+.admin-player div{min-width:0}
+.admin-player small{display:block;color:var(--muted);margin-top:4px}
+.tag{
+  display:inline-block;
+  border-radius:20px;
+  padding:4px 9px;
+  font-size:.75rem;
+  background:var(--mint);
+  color:var(--green);
+  margin-top:5px;
+}
+.tag.pending{
+  background:#fff0d8;
+  color:#80500a;
+}
+.hidden{display:none!important}
+footer{
+  background:var(--dark);
+  color:#e5f0e9;
+  padding:30px 22px;
+  text-align:center;
+  line-height:1.7;
+}
+footer strong{color:white}
+@media(max-width:650px){
+  header{
+    align-items:flex-start;
+    flex-direction:column;
+  }
+  nav{gap:12px}
+  .hero{padding-top:56px}
+  .admin-player{
+    align-items:flex-start;
+    flex-direction:column;
+  }
+}
 </style>
 </head>
+
 <body>
+
 <header>
-  <div class="brand"><span class="logo">USR</span><span>UBE SHUTTLE RW</span></div>
-  <nav><a href="#about">About</a><a href="#competitions">Competitions</a><a href="#register">Register</a><a href="#players">Players</a></nav>
+  <div class="brand">
+    <span class="logo">USR</span>
+    <span>UBE SHUTTLE RW</span>
+  </div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#competitions">Competitions</a>
+    <a href="#results">Results</a>
+    <a href="#register">Register</a>
+    <a href="#players">Players</a>
+  </nav>
 </header>
+
 <section class="hero">
   <div class="eyebrow">RWANDA BADMINTON COMMUNITY</div>
-  <h1>LEARN. RISE.<br>ACHIEVE.</h1>
-  <p>Where every player is encouraged to grow, every dream finds direction, and every talent gets the opportunity to reach its full potential. On Rwanda’s courts, space may be limited, but the ambitions taking shape are limitless.</p>
+  <h1>SMALL COUNTRY.<br>BIG DREAMS.</h1>
+  <p>
+    A home for Rwanda's badminton community.
+    Connecting players, celebrating talent and creating
+    opportunities for the next generation.
+    Our country may be small, but our dreams are big.
+  </p>
   <a class="cta" href="#register">Join the community</a>
 </section>
+
 <main>
-  <p class="intro">UBE SHUTTLE RW brings badminton players together, celebrates emerging talent and helps make opportunities in the sport easier to discover across Rwanda.</p>
-  <section class="section" id="about">
-    <h2>Our mission</h2>
-    <p class="intro">To build a welcoming and organised badminton community where players can connect, develop their skills, take part in competitions and be recognised for their commitment.</p>
-    <div class="cards">
-      <article class="card"><h3>Our purpose</h3><p>To create pathways for participation, connection and growth, so that talent can be seen and every player has room to improve.</p></article>
-      <article class="card"><h3>Why badminton?</h3><p>Badminton develops discipline, agility, confidence and respect. It gives people of different ages and backgrounds a place to challenge themselves and belong.</p></article>
-      <article class="card"><h3>Why join USR?</h3><p>Meet fellow players, discover competitions, follow results and become part of a community that believes every player deserves a fair opportunity.</p></article>
+
+<p class="intro">
+  UBE SHUTTLE RW brings badminton players together,
+  celebrates emerging talent and helps make opportunities
+  in the sport easier to discover across Rwanda.
+</p>
+
+<section class="section" id="about">
+  <h2>Our mission</h2>
+  <p class="intro">
+    To build a welcoming and organised badminton community
+    where players can connect, develop their skills, take part
+    in competitions and be recognised for their commitment.
+  </p>
+
+  <div class="cards">
+    <article class="card">
+      <h3>Our purpose</h3>
+      <p>
+        To create pathways for participation, connection and
+        growth, so that talent can be seen and every player
+        has room to improve.
+      </p>
+    </article>
+
+    <article class="card">
+      <h3>Why badminton?</h3>
+      <p>
+        Badminton develops discipline, agility, confidence
+        and respect. It gives people a place to challenge
+        themselves and belong.
+      </p>
+    </article>
+
+    <article class="card">
+      <h3>Why join USR?</h3>
+      <p>
+        Meet fellow players, discover competitions, follow
+        published results and become part of a community
+        that believes every player deserves an opportunity.
+      </p>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="competitions">
+  <h2>Competitions</h2>
+  <p class="intro">
+    Our competition format is singles: one player against
+    one player. All ages are grouped together in each division.
+  </p>
+
+  <div class="cards">
+    <article class="card">
+      <h3>Boys Singles</h3>
+      <p>Open boys division. All ages are grouped together.</p>
+    </article>
+    <article class="card">
+      <h3>Girls Singles</h3>
+      <p>Open girls division. All ages are grouped together.</p>
+    </article>
+  </div>
+
+  <h3 style="margin-top:28px;color:var(--green)">Published competitions</h3>
+  <div id="competition-list" class="cards">
+    <p class="empty">Loading competitions...</p>
+  </div>
+</section>
+
+<section class="section" id="results">
+  <h2>Results</h2>
+  <p class="intro">
+    Follow competition results published by UBE SHUTTLE RW.
+  </p>
+  <div id="results-list" class="cards">
+    <p class="empty">Loading results...</p>
+  </div>
+</section>
+
+<section class="section" id="register">
+  <h2>Player registration</h2>
+  <p class="intro">
+    Register your interest in joining the UBE SHUTTLE RW
+    badminton community. Registration is free.
+  </p>
+
+  <form id="registration">
+    <label>
+      Full name
+      <input name="name" required maxlength="80" autocomplete="name">
+    </label>
+
+    <label>
+      Age
+      <input name="age" type="number" min="1" max="99" required>
+    </label>
+
+    <label>
+      Phone number
+      <input name="phone" type="tel" required maxlength="30" autocomplete="tel">
+    </label>
+
+    <label>
+      District / location
+      <input name="location" required maxlength="80">
+    </label>
+
+    <label>
+      Division
+      <select name="division" required>
+        <option value="">Choose division</option>
+        <option value="Boys Singles">Boys Singles</option>
+        <option value="Girls Singles">Girls Singles</option>
+      </select>
+    </label>
+
+    <div class="wide" id="guardian-area">
+      <label style="display:flex;align-items:center;gap:10px;font-weight:600">
+        <input type="checkbox" name="guardian_consent" id="guardian-consent">
+        A parent or legal guardian has reviewed this registration and agrees to the submission of the player's information.
+      </label>
     </div>
-  </section>
-  <section class="section" id="competitions">
-    <h2>Competitions</h2>
-    <p class="intro">Our competition format is singles: one player against one player. Players are grouped into two divisions.</p>
-    <div class="cards">
-      <article class="card"><h3>Boys Singles</h3><p>Open boys division. All ages are grouped together.</p></article>
-      <article class="card"><h3>Girls Singles</h3><p>Open girls division. All ages are grouped together.</p></article>
+
+    <div class="wide">
+      <button type="submit" id="register-button">
+        Submit registration
+      </button>
     </div>
-    <p class="notice">Competition dates and venues will be announced here when confirmed.</p>
-  </section>
-  <section class="section" id="register">
-    <h2>Player registration</h2>
-    <p class="intro">Register your interest in joining the USR badminton community. Registration is free.</p>
-    <form id="registration">
-      <label>Full name<input name="name" required maxlength="80" autocomplete="name"></label>
-      <label>Age<input name="age" type="number" min="1" max="99" required></label>
-      <label>Phone number<input name="phone" type="tel" required autocomplete="tel"></label>
-      <label>District / location<input name="location" required maxlength="80"></label>
-      <label>Division<select name="division" required><option value="">Choose division</option><option>Boys Singles</option><option>Girls Singles</option></select></label>
-      <div class="wide"><button type="submit">Submit registration</button></div>
+  </form>
+
+  <p class="notice">
+    Your registration will not appear publicly until approved.
+    Only your name and division may appear on the public
+    player list. Your age, phone number and location are private.
+    If the player is under 18, a parent or legal guardian must
+    review and complete or supervise the registration and give
+    genuine consent. Do not submit a minor's contact details
+    without their guardian's involvement.
+  </p>
+
+  <p id="registration-status" class="status" role="status" aria-live="polite"></p>
+</section>
+
+<section class="section" id="players">
+  <h2>Our players</h2>
+  <p class="intro">
+    Meet players whose registrations have been approved
+    for public display.
+  </p>
+  <ul class="list" id="player-list">
+    <li class="empty">Loading players...</li>
+  </ul>
+</section>
+
+<section class="section" id="owner">
+  <h2>Owner access</h2>
+  <p class="intro">
+    Private management area. Only the authorised website
+    owner can sign in.
+  </p>
+
+  <div class="admin-box" id="login-box">
+    <h3>Owner login</h3>
+    <form id="login-form">
+      <label class="wide">
+        Owner email
+        <input type="email" name="email" required autocomplete="username">
+      </label>
+      <label class="wide">
+        Password
+        <input type="password" name="password" required autocomplete="current-password">
+      </label>
+      <div class="wide">
+        <button type="submit" id="login-button">Sign in</button>
+      </div>
     </form>
-    <p class="notice">Prototype notice: this preview saves entries only in this browser on this device. It does not send information to a shared database. Do not enter sensitive information. If you are under 18, ask a parent or guardian before submitting personal details.</p>
-    <p id="status" role="status" aria-live="polite"></p>
-  </section>
-  <section class="section" id="players">
-    <h2>Registered players</h2>
-    <p class="intro">Names entered in this browser appear below. This is a local preview, not a public shared player list.</p>
-    <ul class="list" id="player-list"><li class="empty">No local registrations yet.</li></ul>
-  </section>
+    <p id="login-status" class="status" role="status" aria-live="polite"></p>
+  </div>
+
+  <div class="admin-box hidden" id="admin-box">
+    <h3>Owner dashboard</h3>
+    <p id="admin-welcome" class="notice"></p>
+
+    <h3>Player registrations</h3>
+    <p class="notice">
+      Review registrations and choose which player names
+      are visible on the public website.
+    </p>
+
+    <div id="admin-player-list">
+      <p class="empty">Loading registrations...</p>
+    </div>
+
+    <p class="notice">
+      Competition and result records can currently be managed
+      through your Supabase dashboard. The public website
+      displays records allowed by your database's published
+      content policies.
+    </p>
+
+    <button type="button" class="secondary-button" id="refresh-admin">
+      Refresh registrations
+    </button>
+    <button type="button" class="danger-button" id="logout-button">
+      Sign out
+    </button>
+    <p id="admin-status" class="status" role="status" aria-live="polite"></p>
+  </div>
+</section>
+
 </main>
-<footer><strong>UBE SHUTTLE RW (USR)</strong><br>Growing the game. Connecting players. Creating opportunity.<br><small>USR.AMI</small></footer>
+
+<footer>
+  <strong>UBE SHUTTLE RW (USR)</strong><br>
+  Small Country. Big Dreams.<br>
+  Growing the game. Connecting players. Creating opportunity.
+  <br><small>USR.AMI</small>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
 <script>
-const form=document.getElementById('registration'), list=document.getElementById('player-list'), status=document.getElementById('status');
-function loadPlayers(){let entries=[];try{entries=JSON.parse(localStorage.getItem('usr_players')||'[]')}catch(e){}list.innerHTML='';if(!entries.length){list.innerHTML='<li class="empty">No local registrations yet.</li>';return}entries.forEach(p=>{const li=document.createElement('li');li.textContent=p.name+' — '+p.division;list.appendChild(li)})}
-form.addEventListener('submit',e=>{e.preventDefault();const data=new FormData(form);const entry={name:String(data.get('name')).trim(),age:data.get('age'),phone:String(data.get('phone')).trim(),location:String(data.get('location')).trim(),division:data.get('division')};let entries=[];try{entries=JSON.parse(localStorage.getItem('usr_players')||'[]')}catch(e){}entries.push(entry);localStorage.setItem('usr_players',JSON.stringify(entries));form.reset();status.textContent='Saved in this browser only. This is not a shared registration.';loadPlayers()});loadPlayers();
+/* ==========================================
+   SUPABASE CONNECTION
+   Replace only these two values.
+   Use your Project URL and Publishable key.
+   NEVER use your secret/service_role key here.
+========================================== */
+
+const SUPABASE_URL = "YOUR_PROJECT_URL";
+const SUPABASE_KEY = "YOUR_PUBLISHABLE_KEY";
+
+/* ==========================================
+   WEBSITE SETUP
+========================================== */
+
+const form = document.getElementById("registration");
+const registerButton = document.getElementById("register-button");
+const registrationStatus = document.getElementById("registration-status");
+const playerList = document.getElementById("player-list");
+
+const competitionList = document.getElementById("competition-list");
+const resultsList = document.getElementById("results-list");
+
+const loginForm = document.getElementById("login-form");
+const loginButton = document.getElementById("login-button");
+const loginStatus = document.getElementById("login-status");
+
+const loginBox = document.getElementById("login-box");
+const adminBox = document.getElementById("admin-box");
+const adminPlayerList = document.getElementById("admin-player-list");
+const adminStatus = document.getElementById("admin-status");
+
+let db = null;
+let currentUser = null;
+let isAdmin = false;
+
+function setStatus(element, message, type=""){
+  element.textContent = message;
+  element.className = "status " + type;
+}
+
+function makeCard(title, description, extra=""){
+  const article = document.createElement("article");
+  article.className = "card";
+
+  const heading = document.createElement("h3");
+  heading.textContent = title || "Untitled";
+  article.appendChild(heading);
+
+  const paragraph = document.createElement("p");
+  paragraph.textContent = description || "Details will be announced.";
+  article.appendChild(paragraph);
+
+  if(extra){
+    const small = document.createElement("p");
+    small.style.marginTop = "10px";
+    small.textContent = extra;
+    article.appendChild(small);
+  }
+
+  return article;
+}
+
+function safeValue(row, possibleNames){
+  for(const name of possibleNames){
+    if(row[name] !== undefined && row[name] !== null && row[name] !== ""){
+      return String(row[name]);
+    }
+  }
+  return "";
+}
+
+/* ==========================================
+   CHECK SUPABASE CONFIGURATION
+========================================== */
+
+if(
+  SUPABASE_URL === "https://zedvsawleudenzdjuolr.supabase.co/rest/v1/" ||
+  SUPABASE_KEY === "sb_publishable_HUwiAiZ_26uwoBElHCz-cQ_8piKmQQf"
+){
+  setStatus(
+    registrationStatus,
+    "Website setup is not complete yet. Add your Supabase Project URL and Publishable key in the code.",
+    "error"
+  );
+
+  playerList.innerHTML = '<li class="empty">Database connection not configured yet.</li>';
+
+  competitionList.textContent = "Database connection not configured yet.";
+  resultsList.textContent = "Database connection not configured yet.";
+
+}else if(!window.supabase){
+  setStatus(
+    registrationStatus,
+    "The database library could not load. Check your internet connection and reload.",
+    "error"
+  );
+
+}else{
+  db = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
+  startWebsite();
+}
+
+/* ==========================================
+   LOAD PUBLIC WEBSITE CONTENT
+========================================== */
+
+async function startWebsite(){
+  await Promise.all([
+    loadPublicPlayers(),
+    loadCompetitions(),
+    loadResults()
+  ]);
+
+  const {data:{session}} = await db.auth.getSession();
+
+  if(session){
+    await verifyAdmin(session.user);
+  }
+
+  db.auth.onAuthStateChange((_event, session) => {
+    setTimeout(async () => {
+      if(session){
+        await verifyAdmin(session.user);
+      }else{
+        currentUser = null;
+        isAdmin = false;
+        showLoggedOut();
+      }
+    }, 0);
+  });
+}
+
+/* ==========================================
+   PLAYER REGISTRATION
+========================================== */
+
+form.addEventListener("submit", async function(event){
+  event.preventDefault();
+
+  if(!db){
+    setStatus(registrationStatus, "Database is not connected yet.", "error");
+    return;
+  }
+
+  const data = new FormData(form);
+
+  const fullName = String(data.get("name") || "").trim();
+  const age = Number(data.get("age"));
+  const phone = String(data.get("phone") || "").trim();
+  const location = String(data.get("location") || "").trim();
+  const division = String(data.get("division") || "");
+  const guardianConsent = document.getElementById("guardian-consent").checked;
+
+  if(!fullName || !phone || !location || !age || !division){
+    setStatus(registrationStatus, "Please complete all required fields.", "error");
+    return;
+  }
+
+  if(age < 18 && !guardianConsent){
+    setStatus(
+      registrationStatus,
+      "A parent or legal guardian must review this registration and give consent for a player under 18.",
+      "error"
+    );
+    return;
+  }
+
+  registerButton.disabled = true;
+  registerButton.textContent = "Submitting...";
+
+  setStatus(registrationStatus, "Sending your registration...", "");
+
+  try{
+    const {error} = await db.rpc("register_player", {
+      p_full_name: fullName,
+      p_age: age,
+      p_phone: phone,
+      p_location: location,
+      p_division: division,
+      p_guardian_consent: guardianConsent
+    });
+
+    if(error) throw error;
+
+    form.reset();
+
+    setStatus(
+      registrationStatus,
+      "Registration received! Your name will appear publicly only after the website owner approves it.",
+      "success"
+    );
+
+  }catch(error){
+    console.error(error);
+    setStatus(
+      registrationStatus,
+      error.message || "Registration failed. Please try again later.",
+      "error"
+    );
+  }finally{
+    registerButton.disabled = false;
+    registerButton.textContent = "Submit registration";
+  }
+});
+
+/* ==========================================
+   PUBLIC PLAYER LIST
+   Only names and divisions are requested.
+========================================== */
+
+async function loadPublicPlayers(){
+  if(!db) return;
+
+  playerList.innerHTML = '<li class="empty">Loading players...</li>';
+
+  const {data,error} = await db
+    .from("public_players")
+    .select("id, full_name, division")
+    .eq("visible", true)
+    .order("created_at", {ascending:false});
+
+  if(error){
+    console.error(error);
+    playerList.innerHTML = '<li class="empty">Players could not be loaded right now.</li>';
+    return;
+  }
+
+  playerList.innerHTML = "";
+
+  if(!data || data.length === 0){
+    playerList.innerHTML = '<li class="empty">No approved players to display yet.</li>';
+    return;
+  }
+
+  data.forEach(player => {
+    const li = document.createElement("li");
+    li.textContent = player.full_name + " — " + player.division;
+    playerList.appendChild(li);
+  });
+}
+
+/* ==========================================
+   PUBLIC COMPETITIONS
+   Database policies control which records
+   visitors are allowed to see.
+========================================== */
+
+async function loadCompetitions(){
+  if(!db) return;
+
+  competitionList.textContent = "Loading competitions...";
+
+  const {data,error} = await db
+    .from("competitions")
+    .select("*");
+
+  if(error){
+    console.error(error);
+    competitionList.textContent = "Competitions are not available right now.";
+    return;
+  }
+
+  competitionList.innerHTML = "";
+
+  if(!data || data.length === 0){
+    competitionList.textContent = "No published competitions yet. Check back for announcements.";
+    return;
+  }
+
+  data.forEach(row => {
+    const title = safeValue(row, ["title","name","competition_name","event_name"]);
+    const date = safeValue(row, ["date","competition_date","event_date"]);
+    const venue = safeValue(row, ["venue","location"]);
+    const division = safeValue(row, ["division","category"]);
+    const description = safeValue(row, ["description","details"]);
+
+    const details = [
+      date ? "Date: " + date : "",
+      venue ? "Venue: " + venue : "",
+      division ? "Division: " + division : ""
+    ].filter(Boolean).join(" • ");
+
+    competitionList.appendChild(
+      makeCard(title || "Competition", description || details || "Competition details", details)
+    );
+  });
+}
+
+/* ==========================================
+   PUBLIC RESULTS
+========================================== */
+
+async function loadResults(){
+  if(!db) return;
+
+  resultsList.textContent = "Loading results...";
+
+  const {data,error} = await db
+    .from("results")
+    .select("*");
+
+  if(error){
+    console.error(error);
+    resultsList.textContent = "Results are not available right now.";
+    return;
+  }
+
+  resultsList.innerHTML = "";
+
+  if(!data || data.length === 0){
+    resultsList.textContent = "No published results yet.";
+    return;
+  }
+
+  data.forEach(row => {
+    const title = safeValue(row, ["title","competition_name","event_name","name"]);
+    const player = safeValue(row, ["player_name","full_name","winner"]);
+    const position = safeValue(row, ["position","rank","place"]);
+    const score = safeValue(row, ["score","result"]);
+    const division = safeValue(row, ["division","category"]);
+
+    const details = [
+      player ? "Player: " + player : "",
+      position ? "Position: " + position : "",
+      score ? "Score: " + score : "",
+      division ? "Division: " + division : ""
+    ].filter(Boolean).join(" • ");
+
+    resultsList.appendChild(
+      makeCard(title || "Competition result", details || "Published result", "")
+    );
+  });
+}
+
+/* ==========================================
+   OWNER LOGIN
+========================================== */
+
+loginForm.addEventListener("submit", async function(event){
+  event.preventDefault();
+
+  if(!db) return;
+
+  const data = new FormData(loginForm);
+  const email = String(data.get("email") || "").trim();
+  const password = String(data.get("password") || "");
+
+  loginButton.disabled = true;
+  loginButton.textContent = "Signing in...";
+
+  setStatus(loginStatus, "Checking your account...", "");
+
+  try{
+    const {data:loginData,error} = await db.auth.signInWithPassword({
+      email,
+      password
+    });
+
+    if(error) throw error;
+
+    await verifyAdmin(loginData.user);
+
+  }catch(error){
+    console.error(error);
+    setStatus(
+      loginStatus,
+      error.message || "Login failed. Check your details.",
+      "error"
+    );
+  }finally{
+    loginButton.disabled = false;
+    loginButton.textContent = "Sign in";
+  }
+});
+
+/* ==========================================
+   VERIFY THE OWNER
+   The account must exist in admin_users.
+========================================== */
+
+async function verifyAdmin(user){
+  if(!db || !user) return;
+
+  currentUser = user;
+
+  const {data,error} = await db
+    .from("admin_users")
+    .select("user_id")
+    .eq("user_id", user.id)
+    .maybeSingle();
+
+  if(error || !data){
+    isAdmin = false;
+
+    setStatus(
+      loginStatus,
+      "This account is not authorised to access the owner dashboard.",
+      "error"
+    );
+
+    await db.auth.signOut();
+    showLoggedOut();
+    return;
+  }
+
+  isAdmin = true;
+
+  loginBox.classList.add("hidden");
+  adminBox.classList.remove("hidden");
+
+  document.getElementById("admin-welcome").textContent =
+    "Signed in as " + user.email + ". You have owner access.";
+
+  setStatus(loginStatus, "", "");
+  await loadAdminPlayers();
+}
+
+/* ==========================================
+   OWNER DASHBOARD
+   Manage public visibility of players.
+========================================== */
+
+function showLoggedOut(){
+  loginBox.classList.remove("hidden");
+  adminBox.classList.add("hidden");
+  adminPlayerList.innerHTML = "";
+}
+
+async function loadAdminPlayers(){
+  if(!db || !isAdmin) return;
+
+  adminPlayerList.innerHTML = '<p class="empty">Loading registrations...</p>';
+
+  const {data,error} = await db
+    .from("public_players")
+    .select("id, full_name, division, visible, created_at")
+    .order("created_at", {ascending:false});
+
+  if(error){
+    console.error(error);
+    adminPlayerList.textContent = "Could not load registrations.";
+    return;
+  }
+
+  adminPlayerList.innerHTML = "";
+
+  if(!data || data.length === 0){
+    adminPlayerList.innerHTML = '<p class="empty">No registrations yet.</p>';
+    return;
+  }
+
+  data.forEach(player => {
+    const item = document.createElement("div");
+    item.className = "admin-player";
+
+    const info = document.createElement("div");
+
+    const name = document.createElement("strong");
+    name.textContent = player.full_name;
+    info.appendChild(name);
+
+    const division = document.createElement("small");
+    division.textContent = player.division;
+    info.appendChild(division);
+
+    const status = document.createElement("span");
+    status.className = player.visible ? "tag" : "tag pending";
+    status.textContent = player.visible ? "Public" : "Waiting for approval";
+    info.appendChild(status);
+
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = player.visible ? "secondary-button" : "";
+    button.textContent = player.visible ? "Hide player" : "Approve player";
+
+    button.addEventListener("click", async function(){
+      await changePlayerVisibility(player.id, !player.visible, button);
+    });
+
+    item.appendChild(info);
+    item.appendChild(button);
+    adminPlayerList.appendChild(item);
+  });
+}
+
+async function changePlayerVisibility(playerId, newVisibility, button){
+  if(!db || !isAdmin) return;
+
+  button.disabled = true;
+  button.textContent = "Saving...";
+
+  const {error} = await db
+    .from("public_players")
+    .update({visible:newVisibility})
+    .eq("id", playerId);
+
+  if(error){
+    console.error(error);
+    setStatus(adminStatus, "Could not update this player. Check your database policies.", "error");
+    button.disabled = false;
+    button.textContent = newVisibility ? "Approve player" : "Hide player";
+    return;
+  }
+
+  setStatus(adminStatus, "Player visibility updated.", "success");
+
+  await Promise.all([
+    loadAdminPlayers(),
+    loadPublicPlayers()
+  ]);
+}
+
+document.getElementById("refresh-admin").addEventListener("click", async function(){
+  await loadAdminPlayers();
+});
+
+document.getElementById("logout-button").addEventListener("click", async function(){
+  if(!db) return;
+
+  await db.auth.signOut();
+
+  currentUser = null;
+  isAdmin = false;
+
+  showLoggedOut();
+
+  setStatus(loginStatus, "You have signed out.", "success");
+});
+
 </script>
-</body></html>
+</body>
+</html>
