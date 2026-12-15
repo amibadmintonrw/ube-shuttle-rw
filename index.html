@@ -905,7 +905,68 @@ async function loadResults(){
    OWNER LOGIN
 ========================================== */
 
-loginForm.addEventListener("submit", async function(event) {
+<div id="reset-password-box" class="hidden">
+  <h3>Set a New Password</h3>
+  <input
+    type="password"
+    id="new-password"
+    placeholder="Enter your new password"
+    minlength="8"
+    required
+  >
+  <button type="button" id="save-new-password">
+    Update Password
+  </button>
+  <p id="reset-status"></p>
+</div>
+
+  
+/* PASSWORD RESET */
+
+const resetBox = document.getElementById("reset-password-box");
+const newPasswordInput = document.getElementById("new-password");
+const resetStatus = document.getElementById("reset-status");
+const savePasswordButton = document.getElementById("save-new-password");
+
+const passwordRecovery =
+  window.location.hash.includes("type=recovery") ||
+  window.location.search.includes("type=recovery");
+
+if (passwordRecovery) {
+  resetBox.classList.remove("hidden");
+  document.getElementById("owner-login").classList.add("hidden");
+}
+
+savePasswordButton.addEventListener("click", async function() {
+  const newPassword = newPasswordInput.value;
+
+  if (newPassword.length < 8) {
+    resetStatus.textContent = "Use at least 8 characters.";
+    return;
+  }
+
+  savePasswordButton.disabled = true;
+  resetStatus.textContent = "Updating password...";
+
+  try {
+    const { error } = await db.auth.updateUser({
+      password: newPassword
+    });
+
+    if (error) throw error;
+
+    resetStatus.textContent = "Password updated successfully!";
+    newPasswordInput.value = "";
+
+  } catch (error) {
+    resetStatus.textContent = error.message;
+  } finally {
+    savePasswordButton.disabled = false;
+  }
+});
+
+
+  loginForm.addEventListener("submit", async function(event) {
   event.preventDefault();
 
   if (!db) {
