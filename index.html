@@ -545,7 +545,7 @@ footer strong{color:white}
    NEVER use your secret/service_role key here.
 ========================================== */
 
-const SUPABASE_URL = const SUPABASE_URL = "https://zedvsawleudenzdjuolr.supabase.co";
+const SUPABASE_URL = "https://zedvsawleudenzdjuolr.supabase.co";
 const SUPABASE_KEY = "sb_publishable_HUwiAiZ_26uwoBElHCz-cQ_8piKmQQf";
 
 /* ==========================================
@@ -680,7 +680,9 @@ async function startWebsite(){
   const {data:{session}} = await db.auth.getSession();
 
   if(session){
-    await verifyAdmin(session.user);
+    setStatus(loginStatus, "Login successful. Checking owner permissions...", "success");
+
+await verifyAdmin(loginData.user);
   }
 
   db.auth.onAuthStateChange((_event, session) => {
