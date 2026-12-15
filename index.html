@@ -898,46 +898,63 @@ async function loadResults(){
   });
 }
 
+
 /* ==========================================
    OWNER LOGIN
 ========================================== */
 
-loginForm.addEventListener("submit", async function(event){
+loginForm.addEventListener("submit", async function(event) {
   event.preventDefault();
 
-  if(!db) return;
+  if (!db) {
+    setStatus(loginStatus, "Database is not connected.", "error");
+    return;
+  }
 
   const data = new FormData(loginForm);
   const email = String(data.get("email") || "").trim();
   const password = String(data.get("password") || "");
+
+  if (!email || !password) {
+    setStatus(loginStatus, "Enter your email and password.", "error");
+    return;
+  }
 
   loginButton.disabled = true;
   loginButton.textContent = "Signing in...";
 
   setStatus(loginStatus, "Checking your account...", "");
 
-  try{
-    const {data:loginData,error} = await db.auth.signInWithPassword({
-      email,
-      password
-    });
+  try {
+    const { data: loginData, error } =
+      await db.auth.signInWithPassword({
+        email: email,
+        password: password
+      });
 
-    if(error) throw error;
+    if (error) throw error;
+
+    if (!loginData.user) {
+      throw new Error("Login succeeded but no user was returned.");
+    }
 
     await verifyAdmin(loginData.user);
 
-  }catch(error){
-    console.error(error);
+  } catch (error) {
+    console.error("Owner login error:", error);
+
     setStatus(
       loginStatus,
-      error.message || "Login failed. Check your details.",
+      error.message || "Login failed. Please try again.",
       "error"
     );
-  }finally{
+
+  } finally {
     loginButton.disabled = false;
     loginButton.textContent = "Sign in";
   }
 });
+
 
 /* ==========================================
    VERIFY THE OWNER
