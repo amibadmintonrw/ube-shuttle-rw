@@ -905,7 +905,23 @@ async function loadResults(){
    OWNER LOGIN
 ========================================== */
 
-<div id="reset-password-box" class="hidden">
+<div class="admin-box hidden" id="reset-password-box">
+  <h3>Set a New Password</h3>
+  <label>
+    New password
+    <input
+      type="password"
+      id="new-password"
+      minlength="8"
+      required
+      autocomplete="new-password"
+    >
+  </label>
+  <button type="button" id="save-new-password">
+    Update Password
+  </button>
+  <p id="reset-status" class="status" role="status"></p>
+</div>
   <h3>Set a New Password</h3>
   <input
     type="password"
@@ -934,7 +950,7 @@ const passwordRecovery =
 
 if (passwordRecovery) {
   resetBox.classList.remove("hidden");
-  document.getElementById("owner-login").classList.add("hidden");
+  loginBox.classList.add("hidden");
 }
 
 savePasswordButton.addEventListener("click", async function() {
@@ -1003,7 +1019,7 @@ savePasswordButton.addEventListener("click", async function() {
 
     setStatus(loginStatus, "Login successful. Checking owner permissions...", "success");
 
-await verifyAdmin(loginData.user);
+await verifyAdmin(session.user);
 
   } catch (error) {
     console.error("Owner login error:", error);
